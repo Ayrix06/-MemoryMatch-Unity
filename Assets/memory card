@@ -1,0 +1,23 @@
+
+using UnityEngine;
+
+public class MemoryCard : MonoBehaviour
+{
+    [SerializeField] private GameObject cardBackSymbol;
+    [SerializeField] private GameObject cardFrontImage;
+
+    private bool isFaceUp = false;
+
+    public void FlipCard()
+    {
+        if (isFaceUp)
+        {
+            return;
+        }
+
+        isFaceUp = true;
+
+        cardBackSymbol.SetActive(false);
+        cardFrontImage.SetActive(true);
+    }
+}
