@@ -1,4 +1,5 @@
 
+
 # Unity generated folders
 [Ll]ibrary/
 [Tt]emp/
@@ -19,10 +20,16 @@
 *.suo
 *.user
 *.userprefs
+*.pidb
 *.pdb
 *.mdb
+*.svclog
 
-# OS files
+# Unity cache
+sysinfo.txt
+*.stackdump
+
+# Operating system files
 .DS_Store
 Thumbs.db
 Desktop.ini
